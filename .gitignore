@@ -9,13 +9,16 @@ build/
 client/dist/
 client/build/
 server/dist/
+.serverless/
 
-# Environment variables
+# Environment variables - SECRET
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+.env.*
+.env.*.local
 
 # Logs
 *.log
@@ -23,11 +26,18 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
+pnpm-debug.log*
+server/logs/
+logs/
 
-# Database files
+# Database files - SECRET
 *.sqlite
 *.sqlite3
+*.db
+*.db3
+server/data/homework.db
 server/src/database/db.sqlite
+server/src/database/*.db
 
 # Editor directories and files
 .vscode/
@@ -36,14 +46,58 @@ server/src/database/db.sqlite
 *.swo
 *~
 .DS_Store
+.atom/
+.nvim/
 
 # OS files
 Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
 
 # Testing
 coverage/
 .nyc_output/
+.jest/
+.coverage/
 
 # Temporary files
 tmp/
 temp/
+*.tmp
+*.temp
+
+# Security - SECRET
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+credentials/
+secrets/
+*.env.secret
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Runtime data
+.pid
+.pid.lock
+*.pid
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+shrinkwrap.json
+
+# TypeScript
+*.tsbuildinfo
